@@ -1,0 +1,8 @@
+"Refs","Value","Footprint","Qty","DNP"
+"D1-D4","LED","LED_THT:LED_D3.0mm","4",""
+"E1-E4","C","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal","4",""
+"J1","Supply","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal","1",""
+"J2-J5","S_In","Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical","4",""
+"R1,R3,R5,R7","3k","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","4",""
+"R2,R4,R6,R8","100k","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","4",""
+"U1-U4","PC817","Package_DIP:DIP-4_W7.62mm","4",""

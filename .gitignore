@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------------------
+# KiCad — ignore machine-generated, backup, and per-user state files
+# ---------------------------------------------------------------------------
+
+# Automatic backups (KiCad writes these on every save)
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl-bak
+
+# Auto-saved / recovery files
+_autosave-*
+*.000
+*~
+
+# Per-user editor state (window layout, zoom, last-open sheets)
+*.kicad_prl
+
+# Footprint metadata cache (large, regenerated automatically)
+fp-info-cache
+
+# Lock files
+*.lck
+fp-lib-table.lck
+sym-lib-table.lck
+
+# ---------------------------------------------------------------------------
+# macOS / editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+Thumbs.db
+
+# Project-specific: stray scratch sheet & orphaned gerber job
+untitled.kicad_sch
+/mod_sensor_agua-job.gbrjob
